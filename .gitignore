@@ -10,6 +10,7 @@ eval_runs/
 episode_tc_runs/
 local_runs/
 cluster_jobs/
+scaling_runs/
 
 *.npz
 *.log
